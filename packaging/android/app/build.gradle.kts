@@ -94,7 +94,7 @@ android {
 
     defaultConfig {
         // Not com.activision.boz: installs next to the original game.
-        applicationId = "org.bozredux.client"
+        applicationId = "com.codboz.kero"
         minSdk = 26
         targetSdk = 35
         versionCode = versionMajor.toInt() * 10000 + versionMinor.toInt() * 100 + versionPatch.toInt()
